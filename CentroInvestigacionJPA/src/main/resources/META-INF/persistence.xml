@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.2"
+             xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
+  <persistence-unit name="CentroInvestigacionPU" transaction-type="RESOURCE_LOCAL">
+    <class>ito.investigacion.pojos.Investigadores</class>
+    <class>ito.investigacion.pojos.Proyectos</class>
+    <properties>
+      <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://192.168.0.16:5432/practica6?currentSchema=agro"/>
+      <property name="jakarta.persistence.jdbc.user" value="rperez"/>
+      <property name="jakarta.persistence.jdbc.password" value="rperezPass123"/>
+      <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+    </properties>
+  </persistence-unit>
+</persistence>
+
+
